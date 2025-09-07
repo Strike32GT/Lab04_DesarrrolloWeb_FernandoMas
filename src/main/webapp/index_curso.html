@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pago Alumno</title>
+</head>
+<body>
+  <h2>Calcular importe a pagar</h2>
+  <form action="alumno" method="post">
+    <label for="id">Codigo Alumno</label>
+    <input type="number" name="id" required>
+    <input type="hidden" name="action" value="pago">
+    <button type="submit">Calcular</button>
+  </form>
+</body>
+</html>

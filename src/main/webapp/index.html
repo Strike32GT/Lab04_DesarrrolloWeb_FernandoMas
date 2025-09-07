@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registrar Curso</title>
+</head>
+<body>
+<h2>Registrar nuevo curso</h2>
+<form action="curso" method="post">
+  Codigo: <input type="text" name="codigo" required maxlength="6"><br><br>
+  Nombre: <input type="text" name="nombre" required><br><br>
+  Creditos: <input type="number" name="credito" required><br><br>
+  <input type="submit" value="Guardar">
+</form>
+<br>
+<a href="curso?action=listar">Ver Cursos</a>
+</body>
+</html>
